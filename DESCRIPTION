@@ -1,8 +1,8 @@
 Package: infocausality
 Title: Information-Theoretic Measure of Causality
-Version: 1.0
+Version: 1.1
 Authors@R: 
-    person(given = "Wenbo", family = "Lv",
+    person(given = "Wenbo", family = "Lyu",
            email = "lyu.geosocial@gmail.com", 
            role = c("aut", "cre", "cph"),
            comment = c(ORCID = "0009-0002-6003-3800"))
@@ -16,12 +16,13 @@ BugReports: https://github.com/stscl/infocausality/issues
 Depends: R (>= 4.1.0)
 LinkingTo: Rcpp
 Imports: methods, reticulate (>= 1.41.0), sdsfun, sf, terra
-Suggests: gdverse, ggplot2, knitr, Rcpp, rmarkdown, spEDM, tEDM
+Suggests: gdverse, ggplot2, infoxtr, knitr, Rcpp, rmarkdown, spEDM,
+        tEDM
 VignetteBuilder: knitr
 NeedsCompilation: yes
-Packaged: 2025-10-29 11:25:13 UTC; 31809
-Author: Wenbo Lv [aut, cre, cph] (ORCID:
+Packaged: 2026-03-20 13:09:48 UTC; dell
+Author: Wenbo Lyu [aut, cre, cph] (ORCID:
     <https://orcid.org/0009-0002-6003-3800>)
-Maintainer: Wenbo Lv <lyu.geosocial@gmail.com>
+Maintainer: Wenbo Lyu <lyu.geosocial@gmail.com>
 Repository: CRAN
-Date/Publication: 2025-11-03 18:30:08 UTC
+Date/Publication: 2026-03-20 13:30:08 UTC
